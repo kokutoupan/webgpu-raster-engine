@@ -8,6 +8,9 @@ importers:
 
   .:
     devDependencies:
+      '@webgpu/types':
+        specifier: ^0.1.68
+        version: 0.1.68
       typescript:
         specifier: ~5.9.3
         version: 5.9.3
@@ -379,6 +382,9 @@ packages:
   '@types/estree@1.0.8':
     resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
 
+  '@webgpu/types@0.1.68':
+    resolution: {integrity: sha512-3ab1B59Ojb6RwjOspYLsTpCzbNB3ZaamIAxBMmvnNkiDoLTZUOBXZ9p5nAYVEkQlDdf6qAZWi1pqj9+ypiqznA==}
+
   esbuild@0.27.2:
     resolution: {integrity: sha512-HyNQImnsOC7X9PMNaCIeAm4ISCQXs5a5YasTXVliKv4uuBo1dKrG0A+uQS8M5eXjVMnLg3WgXaKvprHlFJQffw==}
     engines: {node: '>=18'}
@@ -691,6 +697,8 @@ snapshots:
   '@swc/wasm@1.15.8': {}
 
   '@types/estree@1.0.8': {}
+
+  '@webgpu/types@0.1.68': {}
 
   esbuild@0.27.2:
     optionalDependencies:

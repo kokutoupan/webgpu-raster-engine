@@ -1,0 +1,20 @@
+[package]
+name = "core-wasm"
+version = "0.1.0"
+edition = "2024" # 最新エディション！
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# JSとの連携
+wasm-bindgen = "0.2"
+console_error_panic_hook = "0.1" # パニック時のスタックトレース表示に必須
+
+# グラフィックス・数学 (必須級)
+glam = { version = "0.30.9", features = ["bytemuck"] } # ベクトル行列演算
+bytemuck = { version = "1.24", features = ["derive"] } # バイナリ変換用
+
+# (必要に応じて)
+# rand = "0.9"
+# getrandom = { version = "0.3", features = ["wasm_js"] }
